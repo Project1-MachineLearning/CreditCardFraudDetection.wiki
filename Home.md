@@ -62,6 +62,10 @@ Heatmap of Confusion Matrix of all 4 Classifiers After Over Sampling
 
 ![](https://github.com/HarikaGurram/CreditCardFrauddetection_ML_Project/blob/master/Screenshots/CM_Afterstand_2.PNG) 
 
+Accuracy of all models:
+
+![](https://github.com/Project1-MachineLearning/CreditCardFraudDetection/blob/master/Screenshots/AllAccuracy.PNG)
+
 
 Classification Report of all four Classifiers
 
